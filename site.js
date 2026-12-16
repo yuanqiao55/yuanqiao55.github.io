@@ -66,7 +66,15 @@ function publicationRow(paper) {
 
   const journal = document.createElement("cite");
   journal.textContent = paper.journal;
-  row.querySelector(".citation").append(journal, ` · ${paper.details}`);
+  const citation = row.querySelector(".citation");
+  citation.append(journal, ` · ${paper.details}`);
+
+  if (paper.distinction) {
+    const distinction = document.createElement("span");
+    distinction.className = "paper-distinction";
+    distinction.textContent = paper.distinction;
+    citation.append(" ", distinction);
+  }
 
   if (paper.doi) {
     const doi = row.querySelector(".paper-doi");

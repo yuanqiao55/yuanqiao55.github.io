@@ -7,6 +7,7 @@ const publications = [
     "year": 2024,
     "details": "63(52), e202411632",
     "doi": "10.1002/anie.202411632",
+    "distinction": "Very Important Paper (VIP)",
     "selected": true,
     "firstAuthor": true
   },

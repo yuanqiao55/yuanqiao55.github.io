@@ -484,6 +484,16 @@ h2 { font-size: clamp(2.4rem, 4vw, 3.5rem); line-height: 1.06; }
   line-height: 1.55;
 }
 
+.paper-distinction {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: #f5e8c5;
+  color: #634711;
+  font-size: .8rem;
+  font-weight: 700;
+}
+
 .paper-authors strong { color: var(--ink); }
 .empty-results { padding-block: 18px; border-top: 1px solid var(--line); }
 .all-papers { margin-top: 20px; }
