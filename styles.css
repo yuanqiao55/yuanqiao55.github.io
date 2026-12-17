@@ -44,7 +44,7 @@ body {
   font: 400 1rem/1.65 var(--sans);
 }
 
-h1, h2, h3, p, figure { margin: 0; }
+h1, h2, h3, h4, p, figure { margin: 0; }
 a { color: inherit; }
 button, input { font: inherit; }
 button { cursor: pointer; }
@@ -340,7 +340,7 @@ h2 { font-size: clamp(2.4rem, 4vw, 3.5rem); line-height: 1.06; }
   content: "";
 }
 
-.research-card h3, .timeline h3, .subheading {
+.research-card h3, .timeline h4, .subheading {
   font-size: 1.1rem;
   font-weight: 700;
   line-height: 1.4;
@@ -362,6 +362,7 @@ h2 { font-size: clamp(2.4rem, 4vw, 3.5rem); line-height: 1.06; }
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   column-gap: 48px;
+  margin-top: 10px;
 }
 
 .timeline li {
